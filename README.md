@@ -48,10 +48,10 @@ See the complete, typechecked [mainnet example](examples/read-mainnet.ts). Pass 
 
 `getGPU`, `getGPUReputation`, `getGPUAttestations`, `getVerifiedGPUs`, `getProviderReputation`, `verifyGPU`, `getProtocolStats`, `getAssuranceLevels`, `getCompatibility`, `validatePassport`, `getRegistryNode`, `getOnchainReputation`, `verifyAttestation`.
 
-Helpers: `contractsFromManifest`, `meetsAssurance`; assurance constants, names and descriptions are exported. Errors use `GpufyError` with HTTP status and API error code. The inactive mining statistics wrapper is intentionally omitted from this core-only distribution. No transaction signing or submission helper is included.
+Helpers: `contractsFromManifest`, `meetsAssurance`; assurance constants, names and descriptions are exported. Errors use `GpufyError` with HTTP status and API error code. The mining statistics wrapper is intentionally omitted from this core-only distribution. No transaction signing or submission helper is included.
 
 ## Security and license
 
-GPUfy is experimental and unaudited. Compute verification does not prove physical GPU identity or ownership. HARDWARE_ATTESTED is unavailable. Mining, token rewards and claims are not active on mainnet.
+GPUfy is experimental and unaudited. Compute verification does not prove physical GPU identity or ownership. HARDWARE_ATTESTED is unavailable. Compute mining and GPUFY reward earning are live on Robinhood Chain Mainnet (chain ID 4663). Public reward claims open only after on-chain activation; current status is shown at https://gpufy.xyz/mining. Legacy virtual mining is disabled.
 
 [SECURITY.md](SECURITY.md) · [MIT LICENSE](LICENSE) · [Dependency notices](THIRD-PARTY-NOTICES.md)
